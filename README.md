@@ -45,20 +45,15 @@ A comprehensive web application demonstrating the integration between **Streamli
    ```
 
 2. **Start both backend and frontend**:
-   ```bash
-   npm run dev
-   ```
-
-   Or start them separately:
    
    **Backend (FastAPI)**:
    ```bash
-   npm run backend
+   python3 -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
    ```
    
    **Frontend (Streamlit)**:
    ```bash
-   npm run frontend
+   streamlit run streamlit_app.py --server.port 8501 --server.address 0.0.0.0
    ```
 
 ### 🌐 Access Points
